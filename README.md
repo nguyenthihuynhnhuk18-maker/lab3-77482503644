@@ -1,4 +1,4 @@
-# Bộ nhân mul16 – NguyenThiHuynhNhu, 77482503644
+# Lab 3 - NguyenThiHuynhNhu - 77482503644 - repo bo nhan
 
 Repo `lab3-77482503644`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 
