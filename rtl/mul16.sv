@@ -15,7 +15,7 @@ module mul16 #(
     input  wire            req_valid,
     output reg             req_ready,
     input  wire  [W:0]     a,
-    input  wire  [W-1:0]   b
+    input  wire  [W-1:0]   b,
     // phia ket qua
     output reg             resp_valid,
     input  wire            resp_ready,
@@ -25,7 +25,6 @@ module mul16 #(
 
     // TODO (lab bo nhan): khai bao 4 thanh ghi cua datapath theo bang
     //                        "Thanh ghi" trong dac ta (ten, do rong)
-
     // ===== TAM THOI: gan hang so de bien dich duoc. Xoa o lab bo nhan. =====
     assign req_ready  = 1'b0;
     assign resp_valid = 1'b0;
